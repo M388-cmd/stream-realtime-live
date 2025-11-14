@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Multimodal Voice Assistant",
+  "description": "Engage in real-time voice conversations with a multimodal AI assistant powered by the Gemini 2.5 Native Audio (Live API). The assistant can see through your camera and respond with different voices.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
